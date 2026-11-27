@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Winny 每日新闻播客</title>
+    <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
+    <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，不是公开目录里的节目。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Fri, 27 Nov 2026 10:25:13 -0800</lastBuildDate>
+    <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
+      <title>Winny 每日新闻播客</title>
+      <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
+    </image>
+    <itunes:author>Winny</itunes:author>
+    <itunes:summary>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，不是公开目录里的节目。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Winny</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年11月27日（星期五）</title>
+      <description>早上好，Winny！今天是2026年11月27日，星期五，感恩节后的“黑色星期五”。欢迎收听今天的早间新闻，大约十分钟。先说X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Fri, 27 Nov 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-11-27</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-11-27-news-podcast.mp3" length="6696044" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年11月27日（星期五）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年11月27日，星期五，感恩节后的“黑色星期五”。欢迎收听今天的早间新闻，大约十分钟。先说X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>9:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>每日新闻 — 2026年11月26日（星期四）</title>
+      <description>早上好，Winny！今天是2026年11月26日，星期四，感恩节快乐。这是今天的十分钟新闻早班车。先说X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Thu, 26 Nov 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-11-26</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-11-26-news-podcast.mp3" length="6434540" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年11月26日（星期四）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年11月26日，星期四，感恩节快乐。这是今天的十分钟新闻早班车。先说X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>8:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>每日新闻 — 2026年11月25日（星期三）</title>
+      <description>早上好，Winny！今天是2026年11月25日，星期三，明天就是感恩节了。欢迎收听今天的早间新闻，大约十分钟。我们先看X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Wed, 25 Nov 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-11-25</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-11-25-news-podcast.mp3" length="7139276" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年11月25日（星期三）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年11月25日，星期三，明天就是感恩节了。欢迎收听今天的早间新闻，大约十分钟。我们先看X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>9:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>每日新闻 — 2026年11月24日（星期二）</title>
+      <description>大家早上好，今天是二零二六年十一月二十四日，星期二。欢迎收听今天的早间新闻。我们先看看X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Tue, 24 Nov 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-11-24</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-11-24-news-podcast.mp3" length="5818220" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年11月24日（星期二）</itunes:title>
+      <itunes:summary>大家早上好，今天是二零二六年十一月二十四日，星期二。欢迎收听今天的早间新闻。我们先看看X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>8:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>每日新闻 — 2026年11月23日（星期一）</title>
+      <description>早上好，Winny！今天是二零二六年十一月二十三日，星期一，感恩节这一周的开始。欢迎收听今天的早间新闻播报。我们先聊聊X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Mon, 23 Nov 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-11-23</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-11-23-news-podcast.mp3" length="7747244" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年11月23日（星期一）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是二零二六年十一月二十三日，星期一，感恩节这一周的开始。欢迎收听今天的早间新闻播报。我们先聊聊X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>10:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
