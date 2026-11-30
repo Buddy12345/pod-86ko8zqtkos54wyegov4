@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:16:33 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:35:51 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年11月30日（星期一）</title>
+      <description>早上好，Winny！今天是2026年11月30日，星期一，感恩节长周末刚刚结束。这是你的每日新闻简报，大约十分钟。我们先看X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Mon, 30 Nov 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-11-30</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-11-30-news-podcast.mp3" length="6784460" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年11月30日（星期一）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年11月30日，星期一，感恩节长周末刚刚结束。这是你的每日新闻简报，大约十分钟。我们先看X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>9:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>20VC｜20VC｜母基金老兵David Clark：种子基金挑不准、早期业绩全是噪音，AI回调反而是好事（中文双人解读）</title>
       <description>20VC本期请来老牌母基金VenCap的首席投资官David Clark，从LP视角聊大平台基金为何赢、为什么前五年业绩指标不可信，以及他为什么认为AI行业回调对风投是好事。（原节目：20VC (The Twenty Minute VC)《20VC: Why It&#x27;s BS to Think You Can Pick Seed Managers | Why an AI Crash Could Be the Best Thing for VC | Why All Performance Metrics Under Five Years Are BS | Why the Mega Platforms Have Won with David Clark @ VenCap》，2026-11-29）
