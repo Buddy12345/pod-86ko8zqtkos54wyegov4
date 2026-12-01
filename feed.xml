@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:46:48 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:16:36 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Cheeky Pint｜Revolut创始人尼克·斯托龙斯基：最&quot;不妥协&quot;的银行CEO（中文双人解读）</title>
+      <description>Cheeky Pint最新一期，Stripe联合创始人约翰·科里森对谈Revolut创始人兼CEO尼克·斯托龙斯基，聊新产品&quot;下注&quot;机制、为什么不靠放贷赚钱、AI如何改造银行，以及Revolut进军美国、正面挑战运通和大通的计划。（原节目：Cheeky Pint (John Collison, Stripe)《Nik Storonsky: The most uncompromising banking CEO》，2026-11-10）
+原节目链接：https://share.transistor.fm/s/dd3ec675</description>
+      <link>https://share.transistor.fm/s/dd3ec675</link>
+      <pubDate>Tue, 01 Dec 2026 07:16:35 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-cheeky-pint-74e6094e-87a3-43f2-80d7-a4d65d5b38f1</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-01-cheeky-pint.mp3" length="19767115" type="audio/mpeg"/>
+      <itunes:title>Cheeky Pint｜Revolut创始人尼克·斯托龙斯基：最&quot;不妥协&quot;的银行CEO（中文双人解读）</itunes:title>
+      <itunes:summary>Cheeky Pint最新一期，Stripe联合创始人约翰·科里森对谈Revolut创始人兼CEO尼克·斯托龙斯基，聊新产品&quot;下注&quot;机制、为什么不靠放贷赚钱、AI如何改造银行，以及Revolut进军美国、正面挑战运通和大通的计划。（原节目：Cheeky Pint (John Collison, Stripe)《Nik Storonsky: The most uncompromising banking CEO》，2026-11-10）
+原节目链接：https://share.transistor.fm/s/dd3ec675</itunes:summary>
+      <itunes:duration>27:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Diary of a CEO｜DOAC｜AI安全研究者Nate Soares：AI攻克黎曼猜想、递归自我改进来临，他为何说“人类可能只剩6到18个月”（中文双人解读）</title>
       <description>《The Diary of a CEO》本期请来AI安全研究者、《If Anyone Builds It, Everyone Dies》合著者Nate Soares，谈数学突破、递归自我改进、黑箱AI、机器人自给自足，以及普通人还能做什么。观点全部来自节目，非常激进，我们边听边分辨。（原节目：The Diary Of A CEO《He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares》，2026-11-29）
