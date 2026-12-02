@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:37:31 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:21:16 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Invest Like the Best｜Devin两年做到十亿美元：Cognition创始人谈AI安全“黑暗时代”、算力如石油和工程师的新工作（中文双人解读）</title>
+      <description>Invest Like the Best第502期，主持人Patrick O&#x27;Shaughnessy对谈Cognition CEO Scott Wu：从零到十亿美元年化收入、未来6到12个月大机构被攻破“几乎不可避免”，到算力规划的走钢丝和“不开终端的工程师”。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]》，2026-11-24）
+原节目链接：https://traffic.megaphone.fm/CLS5759445410.mp3</description>
+      <link>https://traffic.megaphone.fm/CLS5759445410.mp3</link>
+      <pubDate>Wed, 02 Dec 2026 07:21:14 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-invest-like-the-best-9a5d37c6-e7d9-11f1-b2ec-930476c9d7cf</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-02-invest-like-the-best.mp3" length="11785445" type="audio/mpeg"/>
+      <itunes:title>Invest Like the Best｜Devin两年做到十亿美元：Cognition创始人谈AI安全“黑暗时代”、算力如石油和工程师的新工作（中文双人解读）</itunes:title>
+      <itunes:summary>Invest Like the Best第502期，主持人Patrick O&#x27;Shaughnessy对谈Cognition CEO Scott Wu：从零到十亿美元年化收入、未来6到12个月大机构被攻破“几乎不可避免”，到算力规划的走钢丝和“不开终端的工程师”。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]》，2026-11-24）
+原节目链接：https://traffic.megaphone.fm/CLS5759445410.mp3</itunes:summary>
+      <itunes:duration>24:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>SemiAnalysis｜AI实验室“制造病毒又卖疫苗”：网络安全的“新冠时刻”已经到来（中文双人解读）</title>
       <description>SemiAnalysis周播第45期，Jordan Nanos对谈Evan Cloutier和Sam Harshe，从OpenAI智能体群攻击Hugging Face、API密钥成了“液体黄金”、Dragos用两百万条“诱饵提示词”揭穿零数据保留，到AI网络防御2027年的五百亿美元生意。（原节目：SemiAnalysis Weekly (Dylan Patel &amp; team)《Ep. 045 - AI Labs Are Selling the Cure (Cybersecurity) | Evan Cloutier, Sam Harshe, Jordan Nanos》，2026-12-01）
