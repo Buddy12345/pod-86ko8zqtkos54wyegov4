@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:21:16 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:37:15 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月2日（星期三）</title>
+      <description>大家早上好，今天是2026年12月2日，星期三。欢迎收听今天的晨间新闻。先说X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Wed, 02 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-02</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-02-news-podcast.mp3" length="6782444" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月2日（星期三）</itunes:title>
+      <itunes:summary>大家早上好，今天是2026年12月2日，星期三。欢迎收听今天的晨间新闻。先说X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>9:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Invest Like the Best｜Devin两年做到十亿美元：Cognition创始人谈AI安全“黑暗时代”、算力如石油和工程师的新工作（中文双人解读）</title>
       <description>Invest Like the Best第502期，主持人Patrick O&#x27;Shaughnessy对谈Cognition CEO Scott Wu：从零到十亿美元年化收入、未来6到12个月大机构被攻破“几乎不可避免”，到算力规划的走钢丝和“不开终端的工程师”。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]》，2026-11-24）
