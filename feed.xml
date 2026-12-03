@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:22:34 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:23:22 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>20VC｜20VC：利奥波德预言AI万亿收入、OpenAI融资撞墙、a16z募资200亿美元（中文双人解读）</title>
+      <description>20VC本周三人圆桌：Harry、Rory和Jason拆解利奥波德的167页投资人信、OpenAI融资难题、ElevenLabs对Stripe、风投巨型基金、YC品牌和Zapier“再创业”。（原节目：20VC (The Twenty Minute VC)《20VC: Leopold&#x27;s $1 Trillion AI Revenue Prediction | OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall | a16z Targets $20 Billion New Fund | Why YC is the Rolex of Startups》，2026-12-03）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups</description>
+      <link>https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups</link>
+      <pubDate>Thu, 03 Dec 2026 07:23:20 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-20vc-b9b59af0-549b-4dbc-8bc4-1adc1f7f419f</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-03-20vc.mp3" length="19016881" type="audio/mpeg"/>
+      <itunes:title>20VC｜20VC：利奥波德预言AI万亿收入、OpenAI融资撞墙、a16z募资200亿美元（中文双人解读）</itunes:title>
+      <itunes:summary>20VC本周三人圆桌：Harry、Rory和Jason拆解利奥波德的167页投资人信、OpenAI融资难题、ElevenLabs对Stripe、风投巨型基金、YC品牌和Zapier“再创业”。（原节目：20VC (The Twenty Minute VC)《20VC: Leopold&#x27;s $1 Trillion AI Revenue Prediction | OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall | a16z Targets $20 Billion New Fund | Why YC is the Rolex of Startups》，2026-12-03）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups</itunes:summary>
+      <itunes:duration>26:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>a16z｜边玩边造游戏：Spawn创始人谈“说一句话就改世界”、十人公司靠AI智能体运转（中文双人解读）</title>
       <description>a16z播客新一期，Anish Acharya和Josh Elman与Spawn创始人Jacob Sansbury边录边做一款多人游戏：聊智能体如何写代码、互相审查、替创始人做决定，以及“超人级游戏”为什么可能明年就来。（原节目：The a16z Show《What Happens When Making the Game Becomes the Game? | Spawn》，2026-12-01）
