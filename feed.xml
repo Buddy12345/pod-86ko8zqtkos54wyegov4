@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:19:44 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:35:00 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月4日（星期五）</title>
+      <description>早上好，Winny！今天是2026年12月4日，星期五。欢迎收听今天的晨间新闻。先说X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Fri, 04 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-04</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-04-news-podcast.mp3" length="6632108" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月4日（星期五）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年12月4日，星期五。欢迎收听今天的晨间新闻。先说X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>9:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Invest Like the Best｜迈克尔·戴尔：42年穿越五轮技术周期，AI时代把戴尔“重新发明”一遍（中文双人解读）</title>
       <description>戴尔创始人兼CEO迈克尔·戴尔做客《Invest Like the Best》，从宿舍创业、私有化和收购EMC，讲到为xAI搭建Colossus、模块化数据中心，以及给2500万美国孩子的62.5亿美元捐赠。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]》，2026-12-03）
