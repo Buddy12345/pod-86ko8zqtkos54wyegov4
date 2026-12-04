@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:35:00 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:34:37 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>a16z｜a16z｜导弹缺口：Covenant 要把远程精确打击导弹做到“一年上万枚”（中文双人解读）（中文双人解读）</title>
+      <description>a16z 美国活力团队对话国防初创公司 Covenant 总裁 Abby Denburg：为什么远程精确打击是盟国军火库最大的缺口，怎样从第一天就为大规模量产设计导弹，以及a16z 宣布领投其C轮。（原节目：The a16z Show《The Missile Gap: Building the Arsenal for Modern Warfare》，2026-12-04）
+原节目链接：https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c</description>
+      <link>https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c</link>
+      <pubDate>Fri, 04 Dec 2026 10:34:36 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-a16z-2d056655-86f3-47c8-8ec1-05032fda128f</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-04-a16z.mp3" length="18482651" type="audio/mpeg"/>
+      <itunes:title>a16z｜a16z｜导弹缺口：Covenant 要把远程精确打击导弹做到“一年上万枚”（中文双人解读）（中文双人解读）</itunes:title>
+      <itunes:summary>a16z 美国活力团队对话国防初创公司 Covenant 总裁 Abby Denburg：为什么远程精确打击是盟国军火库最大的缺口，怎样从第一天就为大规模量产设计导弹，以及a16z 宣布领投其C轮。（原节目：The a16z Show《The Missile Gap: Building the Arsenal for Modern Warfare》，2026-12-04）
+原节目链接：https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c</itunes:summary>
+      <itunes:duration>25:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月4日（星期五）</title>
       <description>早上好，Winny！今天是2026年12月4日，星期五。欢迎收听今天的晨间新闻。先说X上的科技新闻，再听CNN、华尔街日报和纽约时报的头条。</description>
