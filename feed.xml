@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:37:37 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:44:45 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>20VC｜马斯克老战友Steve Jurvetson：AI对齐做不到也最好别做到、OpenAI未必活得下来、太空数据中心的牛熊之辩（中文双人解读）（中文双人解读）</title>
+      <description>SpaceX董事、特斯拉早期投资人Steve Jurvetson做客20VC，从“AI像青春期孩子”讲到英伟达的护城河、模拟芯片、太空数据中心、谷歌和Waymo，观点辛辣，我们帮你理清并加上投资和湾区视角。（原节目：20VC (The Twenty Minute VC)《20VC: Why OpenAI May Not Survive | Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Bull Case &amp; Bear Case for Data Centres in Space | Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson》，2026-12-07）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson</description>
+      <link>https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson</link>
+      <pubDate>Mon, 07 Dec 2026 10:44:43 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-20vc-7dd90dce-56f6-4135-b763-f3a78d2c9a18</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-07-20vc.mp3" length="12836071" type="audio/mpeg"/>
+      <itunes:title>20VC｜马斯克老战友Steve Jurvetson：AI对齐做不到也最好别做到、OpenAI未必活得下来、太空数据中心的牛熊之辩（中文双人解读）（中文双人解读）</itunes:title>
+      <itunes:summary>SpaceX董事、特斯拉早期投资人Steve Jurvetson做客20VC，从“AI像青春期孩子”讲到英伟达的护城河、模拟芯片、太空数据中心、谷歌和Waymo，观点辛辣，我们帮你理清并加上投资和湾区视角。（原节目：20VC (The Twenty Minute VC)《20VC: Why OpenAI May Not Survive | Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Bull Case &amp; Bear Case for Data Centres in Space | Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson》，2026-12-07）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson</itunes:summary>
+      <itunes:duration>26:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月7日（星期一）</title>
       <description>早上好，Winny！今天是2026年12月7日，星期一。欢迎收听今天的早间新闻。我们先听X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</description>
