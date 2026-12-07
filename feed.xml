@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:25:56 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:37:37 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月7日（星期一）</title>
+      <description>早上好，Winny！今天是2026年12月7日，星期一。欢迎收听今天的早间新闻。我们先听X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Mon, 07 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-07</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-07-news-podcast.mp3" length="6196652" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月7日（星期一）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年12月7日，星期一。欢迎收听今天的早间新闻。我们先听X上的科技新闻，然后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>8:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>All-In｜All-In 第299期｜巴菲特离世、黄仁勋回归遭国会“围攻”、AI 会不会攻破加密？（中文双人解读）（中文双人解读）</title>
       <description>All-In 四位主持人追忆巴菲特，复盘黄仁勋重返英伟达后的两场国会听证和芯片出口政策之争，再聊 AI 接连攻克数学难题引发的“加密恐慌”，以及对信贷市场、比特币和普通人生活的影响。（原节目：All-In《Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett&#x27;s Legacy》，2026-12-04）
