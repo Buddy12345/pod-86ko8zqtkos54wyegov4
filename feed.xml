@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:45:04 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:44:34 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>a16z｜Katzenberg谈AI是好莱坞的“下一个皮克斯时刻”：工具是新的，抵制的剧本是旧的（中文双人解读）</title>
+      <description>《The a16z Show》邀请前迪士尼动画掌门人Jeffrey Katzenberg，回顾当年《玩具总动员》在迪士尼内部差点被否掉的往事，讲他为什么认为AI会像CGI一样扩大创作的画布，以及硅谷必须把授权、同意和补偿做对。（原节目：The a16z Show《AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg》，2026-12-08）
+原节目链接：https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS</description>
+      <link>https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS</link>
+      <pubDate>Tue, 08 Dec 2026 10:44:32 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-a16z-c0e9f8b0-e7f8-4d73-81d1-4d5f716aa0d0</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-08-a16z.mp3" length="11614709" type="audio/mpeg"/>
+      <itunes:title>a16z｜Katzenberg谈AI是好莱坞的“下一个皮克斯时刻”：工具是新的，抵制的剧本是旧的（中文双人解读）</itunes:title>
+      <itunes:summary>《The a16z Show》邀请前迪士尼动画掌门人Jeffrey Katzenberg，回顾当年《玩具总动员》在迪士尼内部差点被否掉的往事，讲他为什么认为AI会像CGI一样扩大创作的画布，以及硅谷必须把授权、同意和补偿做对。（原节目：The a16z Show《AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg》，2026-12-08）
+原节目链接：https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS</itunes:summary>
+      <itunes:duration>24:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月8日（星期二）</title>
       <description>早上好，Winny！今天是2026年12月8日，星期二。欢迎收听今天的早间新闻。今天新增了一个环节，AI算力Top 3。我们先听X上的科技新闻，再听算力、CNN、华尔街日报和纽约时报的头条。</description>
