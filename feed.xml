@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:40:55 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:44:31 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>SemiAnalysis｜亚马逊造了颗“SRAM芯片”卖超快token：Trainium3SR、Trainium4的1152芯片光互连，以及Annapurna开始对外卖芯片（中文双人解读）</title>
+      <description>SemiAnalysis周播第46期，Jordan Nanos和同事Myron Xie、Clara Ee复盘亚马逊在re:Invent 2026上的芯片发布：专做解码的SRAM芯片Trainium3SR如何对比Groq和Cerebras，“快token”到底值不值，Trainium4靠AI辅助设计把算力提升从6倍改成10倍、用近封装光学做到1152颗芯片的扩展域，以及Graviton5和Annapurna对外卖芯片。（原节目：SemiAnalysis Weekly (Dylan Patel &amp; team)《Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators) | Myron Xie, Clara Ee, Jordan Nanos》，2026-12-08）
+原节目链接：https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--046---Amazon-Built-an-SRAM-Chip-to-Sell-Fast-Tokens-AI-Accelerators--Myron-Xie--Clara-Ee--Jordan-Nanos-e3tqvsk</description>
+      <link>https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--046---Amazon-Built-an-SRAM-Chip-to-Sell-Fast-Tokens-AI-Accelerators--Myron-Xie--Clara-Ee--Jordan-Nanos-e3tqvsk</link>
+      <pubDate>Wed, 09 Dec 2026 10:44:29 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-semianalysis-010621e9-2762-43c7-9d64-7d84a9fa6e2f</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-09-semianalysis.mp3" length="11604633" type="audio/mpeg"/>
+      <itunes:title>SemiAnalysis｜亚马逊造了颗“SRAM芯片”卖超快token：Trainium3SR、Trainium4的1152芯片光互连，以及Annapurna开始对外卖芯片（中文双人解读）</itunes:title>
+      <itunes:summary>SemiAnalysis周播第46期，Jordan Nanos和同事Myron Xie、Clara Ee复盘亚马逊在re:Invent 2026上的芯片发布：专做解码的SRAM芯片Trainium3SR如何对比Groq和Cerebras，“快token”到底值不值，Trainium4靠AI辅助设计把算力提升从6倍改成10倍、用近封装光学做到1152颗芯片的扩展域，以及Graviton5和Annapurna对外卖芯片。（原节目：SemiAnalysis Weekly (Dylan Patel &amp; team)《Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators) | Myron Xie, Clara Ee, Jordan Nanos》，2026-12-08）
+原节目链接：https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--046---Amazon-Built-an-SRAM-Chip-to-Sell-Fast-Tokens-AI-Accelerators--Myron-Xie--Clara-Ee--Jordan-Nanos-e3tqvsk</itunes:summary>
+      <itunes:duration>24:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月9日（星期三）</title>
       <description>早上好，Winny！今天是2026年12月9日，星期三。欢迎收听今天的早间新闻。我们先听X上的科技新闻，再听AI算力Top 3，然后是CNN、华尔街日报和纽约时报的头条。</description>
