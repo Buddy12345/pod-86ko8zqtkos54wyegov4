@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:56 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:42:50 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>a16z｜Tacit Labs的“零人生物科技”：AI要学会的不只是生物学，而是科学家怎么做决定（中文双人解读）</title>
+      <description>a16z节目请到Tacit Labs联合创始人兼CEO Nicole Fitzgerald，聊科学为什么是继语言、编程、数学之后AI的下一个前沿，为什么缺的是记录科学家工作过程的“隐性知识”数据，以及她设想的终点：让模型端到端跑完一个药物研发项目。（原节目：The a16z Show《The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald》，2026-12-10）
+原节目链接：https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj</description>
+      <link>https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj</link>
+      <pubDate>Thu, 10 Dec 2026 10:42:48 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-a16z-0369fa57-47f1-49a6-aa74-9ba73490d77a</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-10-a16z.mp3" length="12827573" type="audio/mpeg"/>
+      <itunes:title>a16z｜Tacit Labs的“零人生物科技”：AI要学会的不只是生物学，而是科学家怎么做决定（中文双人解读）</itunes:title>
+      <itunes:summary>a16z节目请到Tacit Labs联合创始人兼CEO Nicole Fitzgerald，聊科学为什么是继语言、编程、数学之后AI的下一个前沿，为什么缺的是记录科学家工作过程的“隐性知识”数据，以及她设想的终点：让模型端到端跑完一个药物研发项目。（原节目：The a16z Show《The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald》，2026-12-10）
+原节目链接：https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj</itunes:summary>
+      <itunes:duration>26:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月10日（星期四）</title>
       <description>早上好，Winny！今天是2026年12月10日，星期四。欢迎收听今天的早间新闻。我们先听X上的科技新闻，再听AI算力Top 3，然后是CNN、华尔街日报和纽约时报的头条。</description>
