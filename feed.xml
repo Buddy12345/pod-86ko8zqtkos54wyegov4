@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:44:31 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:22:38 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Invest Like the Best｜Flapping Airplanes兄弟创业：赌AI不是“历史的终结”，教模型像人一样用更少数据学习（中文双人解读）</title>
+      <description>Invest Like the Best第504期，Ben和Asher Spector两兄弟讲他们23人的AI实验室Flapping Airplanes：为什么说模型在数据效率上比人类差几千倍、“无神论式”的第一性原理研究、把GPU榨干的mega kernel，以及算力的牛市逻辑和机器人盖房子的愿景。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Ben &amp; Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]》，2026-12-10）
+原节目链接：https://colossus.com/episode/the-efficiency-frontier/</description>
+      <link>https://colossus.com/episode/the-efficiency-frontier/</link>
+      <pubDate>Thu, 10 Dec 2026 07:22:36 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-invest-like-the-best-e01de2ae-f45b-11f1-9cb4-ebfea97a7852</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-10-invest-like-the-best.mp3" length="11733665" type="audio/mpeg"/>
+      <itunes:title>Invest Like the Best｜Flapping Airplanes兄弟创业：赌AI不是“历史的终结”，教模型像人一样用更少数据学习（中文双人解读）</itunes:title>
+      <itunes:summary>Invest Like the Best第504期，Ben和Asher Spector两兄弟讲他们23人的AI实验室Flapping Airplanes：为什么说模型在数据效率上比人类差几千倍、“无神论式”的第一性原理研究、把GPU榨干的mega kernel，以及算力的牛市逻辑和机器人盖房子的愿景。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Ben &amp; Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]》，2026-12-10）
+原节目链接：https://colossus.com/episode/the-efficiency-frontier/</itunes:summary>
+      <itunes:duration>24:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>SemiAnalysis｜亚马逊造了颗“SRAM芯片”卖超快token：Trainium3SR、Trainium4的1152芯片光互连，以及Annapurna开始对外卖芯片（中文双人解读）</title>
       <description>SemiAnalysis周播第46期，Jordan Nanos和同事Myron Xie、Clara Ee复盘亚马逊在re:Invent 2026上的芯片发布：专做解码的SRAM芯片Trainium3SR如何对比Groq和Cerebras，“快token”到底值不值，Trainium4靠AI辅助设计把算力提升从6倍改成10倍、用近封装光学做到1152颗芯片的扩展域，以及Graviton5和Annapurna对外卖芯片。（原节目：SemiAnalysis Weekly (Dylan Patel &amp; team)《Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators) | Myron Xie, Clara Ee, Jordan Nanos》，2026-12-08）
