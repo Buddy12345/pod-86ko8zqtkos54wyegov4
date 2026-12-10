@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:22:38 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:46:56 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月10日（星期四）</title>
+      <description>早上好，Winny！今天是2026年12月10日，星期四。欢迎收听今天的早间新闻。我们先听X上的科技新闻，再听AI算力Top 3，然后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Thu, 10 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-10</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-10-news-podcast.mp3" length="7695116" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月10日（星期四）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年12月10日，星期四。欢迎收听今天的早间新闻。我们先听X上的科技新闻，再听AI算力Top 3，然后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>10:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Invest Like the Best｜Flapping Airplanes兄弟创业：赌AI不是“历史的终结”，教模型像人一样用更少数据学习（中文双人解读）</title>
       <description>Invest Like the Best第504期，Ben和Asher Spector两兄弟讲他们23人的AI实验室Flapping Airplanes：为什么说模型在数据效率上比人类差几千倍、“无神论式”的第一性原理研究、把GPU榨干的mega kernel，以及算力的牛市逻辑和机器人盖房子的愿景。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Ben &amp; Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]》，2026-12-10）
