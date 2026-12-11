@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:35:28 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:36:19 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月11日（星期五）</title>
+      <description>早上好，Winny！今天是2026年12月11日，星期五。欢迎收听今天的早间新闻。我们先听X上的科技新闻，再听AI算力Top 3，然后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-11</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-11-news-podcast.mp3" length="7679276" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月11日（星期五）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年12月11日，星期五。欢迎收听今天的早间新闻。我们先听X上的科技新闻，再听AI算力Top 3，然后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>10:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>20VC｜20VC三人组：黄仁勋国会听证后还能撑多久、OpenAI收入成谜、Cognition估值780亿美元、特斯拉与SpaceX合并告吹（中文双人解读）</title>
       <description>Harry Stebbings、Jason Lemkin和Rory O&#x27;Driscoll三人组复盘本周科技圈大事：黄仁勋被参议院质询、OpenAI收入口径互相矛盾、AI加密恐慌引发比特币下跌、Cognition等三笔大额融资的投资委员会辩论，以及Sequoia喊出千亿美元回报、Snowflake用19个人把增速从29%拉到43%。（原节目：20VC (The Twenty Minute VC)《20VC: Jensen Huang Grilled By Senate: Can He Come Back? | OpenAI Spends $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Reportedly Off | Cyber Chaos Causes Bitcoin Meltdown》，2026-12-09）
