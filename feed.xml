@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:36:19 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:47:33 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>a16z｜AI和真实工作之间缺的那一层：Benedict Evans和Steven Sinofsky谈“普及却用得浅”、模型会不会变成水电煤，以及从自动化旧流程到提出新问题（中文双人解读）</title>
+      <description>a16z节目主持人Erik Torenberg请到科技分析师Benedict Evans和a16z董事会合伙人Steven Sinofsky，围绕Evans最新的“AI问题”演示展开：今年智能体编程大爆发、超大规模云厂商资本开支超过现金流，但大多数人用AI还很浅；两人认为基础模型可能像电信网络一样变成基础设施，真正的机会在上面那层——懂行业的垂直应用，以及帮人提出以前没法问的新问题。（原节目：The a16z Show《The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky》，2026-12-11）
+原节目链接：https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ</description>
+      <link>https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ</link>
+      <pubDate>Fri, 11 Dec 2026 10:47:30 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-a16z-63dbece7-ac17-413f-951a-0e3b9169aa17</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-11-a16z.mp3" length="11738252" type="audio/mpeg"/>
+      <itunes:title>a16z｜AI和真实工作之间缺的那一层：Benedict Evans和Steven Sinofsky谈“普及却用得浅”、模型会不会变成水电煤，以及从自动化旧流程到提出新问题（中文双人解读）</itunes:title>
+      <itunes:summary>a16z节目主持人Erik Torenberg请到科技分析师Benedict Evans和a16z董事会合伙人Steven Sinofsky，围绕Evans最新的“AI问题”演示展开：今年智能体编程大爆发、超大规模云厂商资本开支超过现金流，但大多数人用AI还很浅；两人认为基础模型可能像电信网络一样变成基础设施，真正的机会在上面那层——懂行业的垂直应用，以及帮人提出以前没法问的新问题。（原节目：The a16z Show《The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky》，2026-12-11）
+原节目链接：https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ</itunes:summary>
+      <itunes:duration>24:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月11日（星期五）</title>
       <description>早上好，Winny！今天是2026年12月11日，星期五。欢迎收听今天的早间新闻。我们先听X上的科技新闻，再听AI算力Top 3，然后是CNN、华尔街日报和纽约时报的头条。</description>
