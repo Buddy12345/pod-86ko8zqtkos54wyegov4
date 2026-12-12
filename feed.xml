@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:47:33 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:37:54 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月12日（星期六）</title>
+      <description>早上好，Winny！今天是2026年12月12日，星期六。欢迎收听今天的早间新闻。先说明一下，今天X上的全球和美国热门趋势主要是体育、娱乐和动漫，下面的科技新闻大多是X上正在升温的话题，不是官方热门趋势。我们先看AI。</description>
+      <pubDate>Sat, 12 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-12</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-12-news-podcast.mp3" length="7668908" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月12日（星期六）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年12月12日，星期六。欢迎收听今天的早间新闻。先说明一下，今天X上的全球和美国热门趋势主要是体育、娱乐和动漫，下面的科技新闻大多是X上正在升温的话题，不是官方热门趋势。我们先看AI。</itunes:summary>
+      <itunes:duration>10:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>a16z｜AI和真实工作之间缺的那一层：Benedict Evans和Steven Sinofsky谈“普及却用得浅”、模型会不会变成水电煤，以及从自动化旧流程到提出新问题（中文双人解读）</title>
       <description>a16z节目主持人Erik Torenberg请到科技分析师Benedict Evans和a16z董事会合伙人Steven Sinofsky，围绕Evans最新的“AI问题”演示展开：今年智能体编程大爆发、超大规模云厂商资本开支超过现金流，但大多数人用AI还很浅；两人认为基础模型可能像电信网络一样变成基础设施，真正的机会在上面那层——懂行业的垂直应用，以及帮人提出以前没法问的新问题。（原节目：The a16z Show《The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky》，2026-12-11）
