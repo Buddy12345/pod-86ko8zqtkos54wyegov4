@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:37:54 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:35:10 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月13日（星期日）</title>
+      <description>大家早上好，今天是2026年12月13日，星期天。欢迎收听今天的晨间新闻简报。先说一句，今天X上的官方热搜几乎都是体育和娱乐，比如英超和刚刚去世的演员李·梅杰斯，所以下面的科技新闻主要来自X上的新闻汇总和讨论比较热的帖子，属于上升话题，不是官方热搜。</description>
+      <pubDate>Sun, 13 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-13</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-13-news-podcast.mp3" length="7992044" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月13日（星期日）</itunes:title>
+      <itunes:summary>大家早上好，今天是2026年12月13日，星期天。欢迎收听今天的晨间新闻简报。先说一句，今天X上的官方热搜几乎都是体育和娱乐，比如英超和刚刚去世的演员李·梅杰斯，所以下面的科技新闻主要来自X上的新闻汇总和讨论比较热的帖子，属于上升话题，不是官方热搜。</itunes:summary>
+      <itunes:duration>11:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月12日（星期六）</title>
       <description>早上好，Winny！今天是2026年12月12日，星期六。欢迎收听今天的早间新闻。先说明一下，今天X上的全球和美国热门趋势主要是体育、娱乐和动漫，下面的科技新闻大多是X上正在升温的话题，不是官方热门趋势。我们先看AI。</description>
