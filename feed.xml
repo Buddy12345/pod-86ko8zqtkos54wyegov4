@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:29:34 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:36:42 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月14日（星期一）</title>
+      <description>大家早上好，今天是二零二六年十二月十四日，星期一。欢迎收听今天的早间新闻播报。先说一句，今天 X 上的官方热门话题大多是体育、娱乐和节日内容，科技方面在美国榜单上冒头的，是 DeepSeek V4 和甲骨文的股票代码。下面我们先从 X 上的科技新闻说起。</description>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-14</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-14-news-podcast.mp3" length="7822124" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月14日（星期一）</itunes:title>
+      <itunes:summary>大家早上好，今天是二零二六年十二月十四日，星期一。欢迎收听今天的早间新闻播报。先说一句，今天 X 上的官方热门话题大多是体育、娱乐和节日内容，科技方面在美国榜单上冒头的，是 DeepSeek V4 和甲骨文的股票代码。下面我们先从 X 上的科技新闻说起。</itunes:summary>
+      <itunes:duration>10:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>All-In｜All-In 第300期｜Anthropic“拿下华盛顿”？开源模型被盯上、美联储再加息、衰退风险（中文双人解读）（中文双人解读）</title>
       <description>All-In 四位主持人在第300期里聊开源模型份额暴涨、两部可能限制开源的新法案和“监管俘获”之争，黄仁勋提出英伟达“端到端合规”新模式，以及美联储加息、AI 债务链条和中美稀土休战到期的风险。（原节目：All-In《Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk》，2026-12-11）
