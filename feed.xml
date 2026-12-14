@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:35:10 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:29:34 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>All-In｜All-In 第300期｜Anthropic“拿下华盛顿”？开源模型被盯上、美联储再加息、衰退风险（中文双人解读）（中文双人解读）</title>
+      <description>All-In 四位主持人在第300期里聊开源模型份额暴涨、两部可能限制开源的新法案和“监管俘获”之争，黄仁勋提出英伟达“端到端合规”新模式，以及美联储加息、AI 债务链条和中美稀土休战到期的风险。（原节目：All-In《Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk》，2026-12-11）
+原节目链接：https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk</description>
+      <link>https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk</link>
+      <pubDate>Mon, 14 Dec 2026 07:29:31 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-all-in-5c7ecbc1-3889-43da-bb5e-ae734bf03240</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-14-all-in.mp3" length="18257173" type="audio/mpeg"/>
+      <itunes:title>All-In｜All-In 第300期｜Anthropic“拿下华盛顿”？开源模型被盯上、美联储再加息、衰退风险（中文双人解读）（中文双人解读）</itunes:title>
+      <itunes:summary>All-In 四位主持人在第300期里聊开源模型份额暴涨、两部可能限制开源的新法案和“监管俘获”之争，黄仁勋提出英伟达“端到端合规”新模式，以及美联储加息、AI 债务链条和中美稀土休战到期的风险。（原节目：All-In《Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk》，2026-12-11）
+原节目链接：https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk</itunes:summary>
+      <itunes:duration>25:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月13日（星期日）</title>
       <description>大家早上好，今天是2026年12月13日，星期天。欢迎收听今天的晨间新闻简报。先说一句，今天X上的官方热搜几乎都是体育和娱乐，比如英超和刚刚去世的演员李·梅杰斯，所以下面的科技新闻主要来自X上的新闻汇总和讨论比较热的帖子，属于上升话题，不是官方热搜。</description>
