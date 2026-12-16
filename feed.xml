@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:19:50 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:32:19 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月16日（星期三）</title>
+      <description>早上好，Winny！今天是2026年12月16日，星期三。欢迎收听今天的晨间新闻。今天的主线很清楚：英伟达和黄仁勋的风波，以及刚刚结束的G20峰会。我们先从X上的科技新闻说起。</description>
+      <pubDate>Wed, 16 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-16</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-16-news-podcast.mp3" length="7830476" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月16日（星期三）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年12月16日，星期三。欢迎收听今天的晨间新闻。今天的主线很清楚：英伟达和黄仁勋的风波，以及刚刚结束的G20峰会。我们先从X上的科技新闻说起。</itunes:summary>
+      <itunes:duration>10:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>a16z｜a16z年度大预测：2027年，AI走出屏幕、走进现实世界（中文双人解读）</title>
       <description>a16z一年一度的“Big Ideas”节目，11位投资人谈2027年最值得关注的方向：AI硬件工程、“给科学家建模”、持续学习的软件、用人脑组织做计算、医疗机器人，以及AI时代的网络安全。（原节目：The a16z Show《The Big Ideas Shaping 2027》，2026-12-16）
