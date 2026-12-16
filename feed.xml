@@ -3,15 +3,15 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Winny 每日新闻播客</title>
+    <title>AA Winny 每日新闻播客</title>
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:32:19 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:36:47 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
-      <title>Winny 每日新闻播客</title>
+      <title>AA Winny 每日新闻播客</title>
       <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     </image>
     <itunes:author>Winny</itunes:author>
