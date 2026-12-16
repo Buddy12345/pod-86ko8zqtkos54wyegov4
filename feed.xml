@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:43:35 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:19:50 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>a16z｜a16z年度大预测：2027年，AI走出屏幕、走进现实世界（中文双人解读）</title>
+      <description>a16z一年一度的“Big Ideas”节目，11位投资人谈2027年最值得关注的方向：AI硬件工程、“给科学家建模”、持续学习的软件、用人脑组织做计算、医疗机器人，以及AI时代的网络安全。（原节目：The a16z Show《The Big Ideas Shaping 2027》，2026-12-16）
+原节目链接：https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB</description>
+      <link>https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB</link>
+      <pubDate>Wed, 16 Dec 2026 07:19:47 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-a16z-ebbcaf34-8df7-4833-9009-43a91b7bd650</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-16-a16z.mp3" length="20028313" type="audio/mpeg"/>
+      <itunes:title>a16z｜a16z年度大预测：2027年，AI走出屏幕、走进现实世界（中文双人解读）</itunes:title>
+      <itunes:summary>a16z一年一度的“Big Ideas”节目，11位投资人谈2027年最值得关注的方向：AI硬件工程、“给科学家建模”、持续学习的软件、用人脑组织做计算、医疗机器人，以及AI时代的网络安全。（原节目：The a16z Show《The Big Ideas Shaping 2027》，2026-12-16）
+原节目链接：https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB</itunes:summary>
+      <itunes:duration>27:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Invest Like the Best｜Todd Combs追忆巴菲特：“价格就是我的尽调”、3500亿美元估值投Anthropic、重建美国外包出去的硬产业（中文双人解读）</title>
       <description>Invest Like the Best第505期，跟巴菲特共事15年、现执掌摩根大通战略投资部门的Todd Combs，讲巴菲特和芒格怎么判断生意、苹果是怎么被筛出来的、为什么Anthropic在3500亿美元比600亿美元时更值得投，以及他为什么离开伯克希尔去押注美国再工业化。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]》，2026-12-15）
