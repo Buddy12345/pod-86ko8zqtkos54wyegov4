@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:43:27 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:23:56 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>20VC｜20VC三人行：OpenAI明年上市还是被微软收购？智能体大战、Exa投资之争与网络安全狂潮（中文双人解读）</title>
+      <description>20VC本周三人行节目，Harry、Rory和Jason聊了智能体平台封锁战、OpenAI的困境、英伟达和比特币双双腰斩、ClickHouse/Rogo/Exa三选一，还有黑客攻击潮和Adobe的增长困境。（原节目：20VC (The Twenty Minute VC)《20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Meta Blocks Instinct: Who Wins the Agent Wars | Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? | Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?》，2026-12-16）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber</description>
+      <link>https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber</link>
+      <pubDate>Thu, 17 Dec 2026 07:23:52 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-20vc-a62ca969-6518-4cc4-b01f-5f1c3101f52f</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-17-20vc.mp3" length="21713147" type="audio/mpeg"/>
+      <itunes:title>20VC｜20VC三人行：OpenAI明年上市还是被微软收购？智能体大战、Exa投资之争与网络安全狂潮（中文双人解读）</itunes:title>
+      <itunes:summary>20VC本周三人行节目，Harry、Rory和Jason聊了智能体平台封锁战、OpenAI的困境、英伟达和比特币双双腰斩、ClickHouse/Rogo/Exa三选一，还有黑客攻击潮和Adobe的增长困境。（原节目：20VC (The Twenty Minute VC)《20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Meta Blocks Instinct: Who Wins the Agent Wars | Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? | Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?》，2026-12-16）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber</itunes:summary>
+      <itunes:duration>30:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>All-In｜亚马逊CEO贾西：AWS冲刺万亿营收、2200亿美元资本开支、开源模型之争与纽约配送法案风波（中文双人解读）</title>
       <description>All-In最新访谈，亚马逊CEO安迪·贾西对谈David Friedberg：AI收入增速是当年AWS的440倍、数据中心到底耗多少水、为什么封杀开源模型是“历史性错误”，以及纽约配送法案可能逼亚马逊把配送搬出城。（原节目：All-In《Andy Jassy: Amazon&#x27;s AI Buildout, $1T AWS, Open Source, NYC vs Amazon &amp; the Data Center Fight》，2026-12-16）
