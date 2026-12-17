@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:23:56 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:41:25 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月17日（星期四）</title>
+      <description>大家早上好，今天是2026年12月17日，星期四。欢迎收听今天的早间新闻播报。先说X上的科技新闻，然后是AI算力前三名，最后是CNN、华尔街日报和纽约时报的要闻。今天X上的官方热搜主要是爱泼斯坦文件、商务部长卢特尼克和国会投票，下面这些科技话题属于上升中的讨论，不是官方热搜。</description>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-17</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-17-news-podcast.mp3" length="6889868" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月17日（星期四）</itunes:title>
+      <itunes:summary>大家早上好，今天是2026年12月17日，星期四。欢迎收听今天的早间新闻播报。先说X上的科技新闻，然后是AI算力前三名，最后是CNN、华尔街日报和纽约时报的要闻。今天X上的官方热搜主要是爱泼斯坦文件、商务部长卢特尼克和国会投票，下面这些科技话题属于上升中的讨论，不是官方热搜。</itunes:summary>
+      <itunes:duration>9:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>20VC｜20VC三人行：OpenAI明年上市还是被微软收购？智能体大战、Exa投资之争与网络安全狂潮（中文双人解读）</title>
       <description>20VC本周三人行节目，Harry、Rory和Jason聊了智能体平台封锁战、OpenAI的困境、英伟达和比特币双双腰斩、ClickHouse/Rogo/Exa三选一，还有黑客攻击潮和Adobe的增长困境。（原节目：20VC (The Twenty Minute VC)《20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Meta Blocks Instinct: Who Wins the Agent Wars | Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? | Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?》，2026-12-16）
