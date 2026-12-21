@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:36:42 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:49:51 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>20VC｜20VC｜千次天使投资换来的十条教训：Ed Lando谈错过Etched与Hugging Face、估值敏感与运气（中文双人解读）</title>
+      <description>天使投资人Ed Lando在20VC上复盘十年一千多次投资，讲了十条教训、错过Etched和Hugging Face的遗憾、为什么他认为募预种子基金没意义，以及长寿和大脑修复等他认为的下一个风口。（原节目：20VC (The Twenty Minute VC)《20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando》，2026-12-18）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando</description>
+      <link>https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando</link>
+      <pubDate>Mon, 21 Dec 2026 10:49:47 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-20vc-7b8a557b-2fe9-41c3-8e6d-77d92b59cc7c</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-21-20vc.mp3" length="17125329" type="audio/mpeg"/>
+      <itunes:title>20VC｜20VC｜千次天使投资换来的十条教训：Ed Lando谈错过Etched与Hugging Face、估值敏感与运气（中文双人解读）</itunes:title>
+      <itunes:summary>天使投资人Ed Lando在20VC上复盘十年一千多次投资，讲了十条教训、错过Etched和Hugging Face的遗憾、为什么他认为募预种子基金没意义，以及长寿和大脑修复等他认为的下一个风口。（原节目：20VC (The Twenty Minute VC)《20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando》，2026-12-18）
+原节目链接：https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando</itunes:summary>
+      <itunes:duration>23:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月21日（星期一）</title>
       <description>早上好，今天是2026年12月21日星期一，欢迎收听早间新闻播报。下面用大约十分钟，带您快速了解过去二十四小时X平台的科技与生物医药热点、AI算力前三焦点，以及CNN、华尔街日报和纽约时报的最新要闻。</description>
