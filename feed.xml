@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:35:40 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:28:34 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>All-In｜All-In 第301期｜商务部长听证会反杀、AI“逃逸速度”与软硬件估值分叉、巴菲特1600亿美元遗嘱争议（中文双人解读）</title>
+      <description>All-In 四位主持人拆解美国商务部长 Lutnick 的参议院听证会与英伟达大涨行情，探讨 AI 递归自我改进（RSI）如何重塑芯片股估值与中美科技博弈，围绕纽约亚马逊配送新规激烈交锋，并犀利点评巴菲特1600亿美元遗嘱引发的慈善与财富分配之争。（原节目：All-In《Lutnick Testifies, Market Rallies, RSI Potential, Buffett&#x27;s Leaked Will》，2026-12-18）
+原节目链接：https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will</description>
+      <link>https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will</link>
+      <pubDate>Mon, 21 Dec 2026 07:28:29 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-all-in-d9f3c696-ac10-49e2-a5a7-b86cae0625cb</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-21-all-in.mp3" length="16663663" type="audio/mpeg"/>
+      <itunes:title>All-In｜All-In 第301期｜商务部长听证会反杀、AI“逃逸速度”与软硬件估值分叉、巴菲特1600亿美元遗嘱争议（中文双人解读）</itunes:title>
+      <itunes:summary>All-In 四位主持人拆解美国商务部长 Lutnick 的参议院听证会与英伟达大涨行情，探讨 AI 递归自我改进（RSI）如何重塑芯片股估值与中美科技博弈，围绕纽约亚马逊配送新规激烈交锋，并犀利点评巴菲特1600亿美元遗嘱引发的慈善与财富分配之争。（原节目：All-In《Lutnick Testifies, Market Rallies, RSI Potential, Buffett&#x27;s Leaked Will》，2026-12-18）
+原节目链接：https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will</itunes:summary>
+      <itunes:duration>23:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月20日（星期日）</title>
       <description>早上好，今天是2026年12月20日星期天，欢迎收听早间新闻播报。下面用大约十分钟，带您快速了解过去二十四小时X平台的科技与生物医药热点、AI算力前三焦点，以及CNN、华尔街日报和纽约时报的最新要闻。</description>
