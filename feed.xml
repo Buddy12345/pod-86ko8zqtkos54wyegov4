@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:45:36 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:41:41 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Invest Like the Best｜AI阴影下的艺术、文化与权力：Colossus主编杰里米·斯特恩谈“人类水印”与卓越人生（中文双人解读）</title>
+      <description>在《Invest Like the Best》第506期节目中，主持人帕特里克·奥肖内西专访了Colossus主编杰里米·斯特恩。两人从排爆老兵与托尔斯泰聊起，探讨了AI黑箱决策对民主政治的冲击、作家如何在AI时代留下“人类水印”、无人战争后年轻人的出口，以及独立媒体崛起与冷战文化赞助的历史启示。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]》，2026-12-22）
+原节目链接：https://colossus.com/episode/human-watermarks/</description>
+      <link>https://colossus.com/episode/human-watermarks/</link>
+      <pubDate>Tue, 22 Dec 2026 10:41:36 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-invest-like-the-best-c6f1d3e8-fdb2-11f1-98ac-63178cf8f474</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-22-invest-like-the-best.mp3" length="19415511" type="audio/mpeg"/>
+      <itunes:title>Invest Like the Best｜AI阴影下的艺术、文化与权力：Colossus主编杰里米·斯特恩谈“人类水印”与卓越人生（中文双人解读）</itunes:title>
+      <itunes:summary>在《Invest Like the Best》第506期节目中，主持人帕特里克·奥肖内西专访了Colossus主编杰里米·斯特恩。两人从排爆老兵与托尔斯泰聊起，探讨了AI黑箱决策对民主政治的冲击、作家如何在AI时代留下“人类水印”、无人战争后年轻人的出口，以及独立媒体崛起与冷战文化赞助的历史启示。（原节目：Invest Like the Best (Patrick O&#x27;Shaughnessy)《Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]》，2026-12-22）
+原节目链接：https://colossus.com/episode/human-watermarks/</itunes:summary>
+      <itunes:duration>26:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月22日（星期二）</title>
       <description>早上好，Winny！今天是2026年12月22日，星期二，欢迎收听今天的早间新闻。先看X平台科技热点，再聊AI算力前三强，最后过一遍CNN、华尔街日报和纽约时报的头条。</description>
