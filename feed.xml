@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:39:22 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:45:19 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>a16z｜从“别创业”说起：马克·安德森亲述Mosaic到Netscape的从0到1，互联网如何在没人看好时起飞（中文双人解读）</title>
+      <description>《The a16z Show》重播了2019年Starting Greatness节目中投资人迈克·梅普尔斯对网景联合创始人马克·安德森的访谈。马克讲述了自己如何在伊利诺伊大学做出Mosaic浏览器，如何与吉姆·克拉克靠排除法押注互联网，以及网景的命名风波、上市和加密之战，并复盘了当年互联网缺失的支付与实名两块拼图。（原节目：The a16z Show《REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]》，2026-12-24）
+原节目链接：https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66</description>
+      <link>https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66</link>
+      <pubDate>Thu, 24 Dec 2026 10:45:13 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-a16z-44c3139a-d4f0-401e-8a42-b65e7e1830e9</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-24-a16z.mp3" length="13098309" type="audio/mpeg"/>
+      <itunes:title>a16z｜从“别创业”说起：马克·安德森亲述Mosaic到Netscape的从0到1，互联网如何在没人看好时起飞（中文双人解读）</itunes:title>
+      <itunes:summary>《The a16z Show》重播了2019年Starting Greatness节目中投资人迈克·梅普尔斯对网景联合创始人马克·安德森的访谈。马克讲述了自己如何在伊利诺伊大学做出Mosaic浏览器，如何与吉姆·克拉克靠排除法押注互联网，以及网景的命名风波、上市和加密之战，并复盘了当年互联网缺失的支付与实名两块拼图。（原节目：The a16z Show《REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]》，2026-12-24）
+原节目链接：https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66</itunes:summary>
+      <itunes:duration>27:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>每日新闻 — 2026年12月24日（星期四）</title>
       <description>早上好，今天是2026年12月24日星期四，平安夜快乐，欢迎收听早间新闻播客。今天X平台的全球和美国热搜几乎都是圣诞祝福，科技与医药领域没有官方热搜词，但有不少高热度上升话题。我们先聊人工智能和AI算力前三名，再看高科技、生物医药，最后带来CNN、华尔街日报和纽约时报的头版要闻。</description>
