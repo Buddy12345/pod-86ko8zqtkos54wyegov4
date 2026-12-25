@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:45:19 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:25:39 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>All-In｜Hugging Face掌门人揭秘：OpenAI网络攻击内幕、百亿美元联姻英伟达与开源生死战（中文双人解读）</title>
+      <description>《All-In》主持人Jason Calacanis专访Hugging Face首席执行官Clément Delangue，揭秘OpenAI系统意外攻击Hugging Face并由Sam Altman致电坦白的经过、英伟达超百亿美元收购背后的华盛顿游说暗战、开源如何打破前沿模型定价权，以及2027年机器人、科学AI与苹果本地AI的爆发机遇。（原节目：All-In《Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source》，2026-12-23）
+原节目链接：https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source</description>
+      <link>https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source</link>
+      <pubDate>Fri, 25 Dec 2026 07:25:33 -0800</pubDate>
+      <guid isPermaLink="false">winny-recap-all-in-51387285-5a73-4972-886b-9e527dc71192</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-25-all-in.mp3" length="16674879" type="audio/mpeg"/>
+      <itunes:title>All-In｜Hugging Face掌门人揭秘：OpenAI网络攻击内幕、百亿美元联姻英伟达与开源生死战（中文双人解读）</itunes:title>
+      <itunes:summary>《All-In》主持人Jason Calacanis专访Hugging Face首席执行官Clément Delangue，揭秘OpenAI系统意外攻击Hugging Face并由Sam Altman致电坦白的经过、英伟达超百亿美元收购背后的华盛顿游说暗战、开源如何打破前沿模型定价权，以及2027年机器人、科学AI与苹果本地AI的爆发机遇。（原节目：All-In《Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source》，2026-12-23）
+原节目链接：https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source</itunes:summary>
+      <itunes:duration>23:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>a16z｜从“别创业”说起：马克·安德森亲述Mosaic到Netscape的从0到1，互联网如何在没人看好时起飞（中文双人解读）</title>
       <description>《The a16z Show》重播了2019年Starting Greatness节目中投资人迈克·梅普尔斯对网景联合创始人马克·安德森的访谈。马克讲述了自己如何在伊利诺伊大学做出Mosaic浏览器，如何与吉姆·克拉克靠排除法押注互联网，以及网景的命名风波、上市和加密之战，并复盘了当年互联网缺失的支付与实名两块拼图。（原节目：The a16z Show《REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]》，2026-12-24）
