@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:25:39 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:37:59 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月25日（星期五）</title>
+      <description>早上好，今天是2026年12月25日星期五，圣诞快乐，欢迎收听早间新闻播客。今天X平台的全球和美国热搜榜几乎被圣诞祝福和影视娱乐占据，科技与生物医药领域没有官方热搜词，但有不少高热度上升话题；此外，芬兰击落疑似俄罗斯导弹的消息冲上了热搜。我们先聊人工智能和AI算力前三名，再看高科技和生物医药，最后带来CNN、华尔街日报和纽约时报的头版要闻。</description>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-25</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-25-news-podcast.mp3" length="9442412" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月25日（星期五）</itunes:title>
+      <itunes:summary>早上好，今天是2026年12月25日星期五，圣诞快乐，欢迎收听早间新闻播客。今天X平台的全球和美国热搜榜几乎被圣诞祝福和影视娱乐占据，科技与生物医药领域没有官方热搜词，但有不少高热度上升话题；此外，芬兰击落疑似俄罗斯导弹的消息冲上了热搜。我们先聊人工智能和AI算力前三名，再看高科技和生物医药，最后带来CNN、华尔街日报和纽约时报的头版要闻。</itunes:summary>
+      <itunes:duration>13:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>All-In｜Hugging Face掌门人揭秘：OpenAI网络攻击内幕、百亿美元联姻英伟达与开源生死战（中文双人解读）</title>
       <description>《All-In》主持人Jason Calacanis专访Hugging Face首席执行官Clément Delangue，揭秘OpenAI系统意外攻击Hugging Face并由Sam Altman致电坦白的经过、英伟达超百亿美元收购背后的华盛顿游说暗战、开源如何打破前沿模型定价权，以及2027年机器人、科学AI与苹果本地AI的爆发机遇。（原节目：All-In《Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source》，2026-12-23）
