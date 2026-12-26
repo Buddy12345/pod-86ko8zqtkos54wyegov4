@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:46:51 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:33:53 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月26日（星期六）</title>
+      <description>早上好，今天是2026年12月26日星期六，欢迎收听早间新闻播客。今天X平台的全球和美国官方热搜主要是节礼日、古巴局势以及影视体育话题，科技和生物医药没有登上官方热搜榜，但在开发者和投资圈里有不少高热度的上升话题。我们先聊人工智能、AI算力前三名、高科技和生物医药，最后带来CNN、华尔街日报和纽约时报的头版要闻。</description>
+      <pubDate>Sat, 26 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-26</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-26-news-podcast.mp3" length="10129868" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月26日（星期六）</itunes:title>
+      <itunes:summary>早上好，今天是2026年12月26日星期六，欢迎收听早间新闻播客。今天X平台的全球和美国官方热搜主要是节礼日、古巴局势以及影视体育话题，科技和生物医药没有登上官方热搜榜，但在开发者和投资圈里有不少高热度的上升话题。我们先聊人工智能、AI算力前三名、高科技和生物医药，最后带来CNN、华尔街日报和纽约时报的头版要闻。</itunes:summary>
+      <itunes:duration>14:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>SemiAnalysis｜50吉瓦已成共识，2027年算力大基建何去何从？SpaceX狂建超亚马逊、CoreWeave翻身与三大年终对赌（中文双人解读）</title>
       <description>《SemiAnalysis》年终特辑中，Jordan Nanos与Jeremie Eliahou Ontiveros、Reyk Knuhtsen复盘2026年AI算力狂飙，解析SpaceX如何建出超亚马逊规模的算力、中国海外需求退潮、AI智能体把一周调研压到半天，并立下2027年网安十倍暴涨、新云大洗牌与H100租金跌两成的三大赌约。（原节目：SemiAnalysis Weekly (Dylan Patel &amp; team)《2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout) | Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Jordan Nanos》，2026-12-24）
