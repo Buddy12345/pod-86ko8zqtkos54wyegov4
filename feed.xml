@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:18:34 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:41:17 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2026年12月30日（星期三）</title>
+      <description>早上好，Winny！今天是2026年12月30日，星期三，也是今年倒数第二天。下面是今天的早间新闻，先说X上的科技新闻，然后是AI算力前三名，最后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2026-12-30</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2026-12-30-news-podcast.mp3" length="7342316" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2026年12月30日（星期三）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2026年12月30日，星期三，也是今年倒数第二天。下面是今天的早间新闻，先说X上的科技新闻，然后是AI算力前三名，最后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>10:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>SemiAnalysis｜钱才是新瓶颈：SemiAnalysis年终复盘与2027预测（中文双人解读）</title>
       <description>SemiAnalysis年终特辑，四位分析师复盘2026年的Claude Code之年、CUDA护城河松动、光通信交易和“谁来为AI买单”，并给出2027年的大胆预测。（原节目：SemiAnalysis Weekly (Dylan Patel &amp; team)《2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View) | Clara Ee, Nick Doyle, Abhilash Jain, Jordan Nanos》，2026-12-27）
