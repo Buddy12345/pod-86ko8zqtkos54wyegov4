@@ -7,7 +7,7 @@
     <link>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml</link>
     <description>Winny 的私人每日中文新闻摘要播客。内容为当天早间新闻摘要，另有硅谷科技与投资播客的中文双人解读。不是公开目录里的节目。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:42:42 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:41:04 -0800</lastBuildDate>
     <atom:link href="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/cover.png</url>
@@ -25,6 +25,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>每日新闻 — 2027年1月2日（星期六）</title>
+      <description>早上好，Winny！今天是2027年1月2日，星期六。欢迎收听今天的早间新闻。今天X上全球和美国的头号热门话题都是伊朗，相关帖子超过三百万条。我们先从科技新闻开始，然后是AI算力三大新闻，最后是CNN、华尔街日报和纽约时报的头条。</description>
+      <pubDate>Sat, 02 Jan 2027 08:30:00 -0800</pubDate>
+      <guid isPermaLink="false">winny-news-2027-01-02</guid>
+      <enclosure url="https://buddy12345.github.io/pod-86ko8zqtkos54wyegov4/2027-01-02-news-podcast.mp3" length="7698284" type="audio/mpeg"/>
+      <itunes:title>每日新闻 — 2027年1月2日（星期六）</itunes:title>
+      <itunes:summary>早上好，Winny！今天是2027年1月2日，星期六。欢迎收听今天的早间新闻。今天X上全球和美国的头号热门话题都是伊朗，相关帖子超过三百万条。我们先从科技新闻开始，然后是AI算力三大新闻，最后是CNN、华尔街日报和纽约时报的头条。</itunes:summary>
+      <itunes:duration>10:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>a16z｜Dapper Dan的哈莱姆创业传奇：从街头读懂市场，被大牌告到破产，最后和Gucci合作（中文双人解读）</title>
       <description>a16z重播2019年Ben Horowitz对话传奇设计师Dapper Dan，讲他怎么靠阅读和研究客户开创“Logo狂热”，一次次从零重来，最后和Gucci合作。阿杰和小雨带你听他的故事和里面的生意经。（原节目：The a16z Show《REPLAY: Making Culture, Making Influence: Dapper Dan [2019]》，2026-12-31）
